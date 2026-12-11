@@ -1,0 +1,402 @@
+[
+  {
+    "id": "adv_check_reciprocal_sign_01",
+    "topic": "reciprocal_sign",
+    "question": "Evaluate the improper integral of log(x)/(x**2+(1/2)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      -10.638357487786791
+    ],
+    "expected_exact": "pi*(log(1/2)-1)/(4*(1/2)**3)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)/(x**2+(1/2)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x). At infinity: log(x)/x**4.",
+    "target_error": "The reciprocal transformation has a minus sign and changes the weight; cancellation is not automatic.",
+    "family_scale": "1/2"
+  },
+  {
+    "id": "adv_check_reciprocal_sign_02",
+    "topic": "reciprocal_sign",
+    "question": "Evaluate the improper integral of log(x)/(x**2+(1)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      -0.7853981633974483
+    ],
+    "expected_exact": "pi*(log(1)-1)/(4*(1)**3)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)/(x**2+(1)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x). At infinity: log(x)/x**4.",
+    "target_error": "The reciprocal transformation has a minus sign and changes the weight; cancellation is not automatic.",
+    "family_scale": "1"
+  },
+  {
+    "id": "adv_check_reciprocal_sign_03",
+    "topic": "reciprocal_sign",
+    "question": "Evaluate the improper integral of log(x)/(x**2+(2)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      -0.030125205102693474
+    ],
+    "expected_exact": "pi*(log(2)-1)/(4*(2)**3)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)/(x**2+(2)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x). At infinity: log(x)/x**4.",
+    "target_error": "The reciprocal transformation has a minus sign and changes the weight; cancellation is not automatic.",
+    "family_scale": "2"
+  },
+  {
+    "id": "adv_check_reciprocal_sign_04",
+    "topic": "reciprocal_sign",
+    "question": "Evaluate the improper integral of log(x)/(x**2+(4)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      0.004740545027411761
+    ],
+    "expected_exact": "pi*(log(4)-1)/(4*(4)**3)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)/(x**2+(4)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x). At infinity: log(x)/x**4.",
+    "target_error": "The reciprocal transformation has a minus sign and changes the weight; cancellation is not automatic.",
+    "family_scale": "4"
+  },
+  {
+    "id": "adv_check_weighted_log_01",
+    "topic": "weighted_log",
+    "question": "Evaluate the improper integral of x*log(x)/(x**2+(1/2)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      -1.3862943611198906
+    ],
+    "expected_exact": "log(1/2)/(2*(1/2)**2)",
+    "integral": {
+      "variable": "x",
+      "integrand": "x*log(x)/(x**2+(1/2)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times x*log(x). At infinity: log(x)/x**3.",
+    "target_error": "After scaling, the odd logarithmic contribution cancels but the log(a) contribution remains.",
+    "family_scale": "1/2"
+  },
+  {
+    "id": "adv_check_weighted_log_02",
+    "topic": "weighted_log",
+    "question": "Evaluate the improper integral of x*log(x)/(x**2+(1)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      0.0
+    ],
+    "expected_exact": "log(1)/(2*(1)**2)",
+    "integral": {
+      "variable": "x",
+      "integrand": "x*log(x)/(x**2+(1)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times x*log(x). At infinity: log(x)/x**3.",
+    "target_error": "After scaling, the odd logarithmic contribution cancels but the log(a) contribution remains.",
+    "family_scale": "1"
+  },
+  {
+    "id": "adv_check_weighted_log_03",
+    "topic": "weighted_log",
+    "question": "Evaluate the improper integral of x*log(x)/(x**2+(2)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      0.08664339756999316
+    ],
+    "expected_exact": "log(2)/(2*(2)**2)",
+    "integral": {
+      "variable": "x",
+      "integrand": "x*log(x)/(x**2+(2)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times x*log(x). At infinity: log(x)/x**3.",
+    "target_error": "After scaling, the odd logarithmic contribution cancels but the log(a) contribution remains.",
+    "family_scale": "2"
+  },
+  {
+    "id": "adv_check_weighted_log_04",
+    "topic": "weighted_log",
+    "question": "Evaluate the improper integral of x*log(x)/(x**2+(4)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      0.04332169878499658
+    ],
+    "expected_exact": "log(4)/(2*(4)**2)",
+    "integral": {
+      "variable": "x",
+      "integrand": "x*log(x)/(x**2+(4)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times x*log(x). At infinity: log(x)/x**3.",
+    "target_error": "After scaling, the odd logarithmic contribution cancels but the log(a) contribution remains.",
+    "family_scale": "4"
+  },
+  {
+    "id": "adv_check_quadratic_weight_01",
+    "topic": "quadratic_weight",
+    "question": "Evaluate the improper integral of x**2*log(x)/(x**2+(1/2)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      0.4820032816430956
+    ],
+    "expected_exact": "pi*(log(1/2)+1)/(4*(1/2))",
+    "integral": {
+      "variable": "x",
+      "integrand": "x**2*log(x)/(x**2+(1/2)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times x**2*log(x). At infinity: log(x)/x**2.",
+    "target_error": "The x**2 weight changes the reciprocal relation and the sign of the unscaled logarithmic moment.",
+    "family_scale": "1/2"
+  },
+  {
+    "id": "adv_check_quadratic_weight_02",
+    "topic": "quadratic_weight",
+    "question": "Evaluate the improper integral of x**2*log(x)/(x**2+(1)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      0.7853981633974483
+    ],
+    "expected_exact": "pi*(log(1)+1)/(4*(1))",
+    "integral": {
+      "variable": "x",
+      "integrand": "x**2*log(x)/(x**2+(1)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times x**2*log(x). At infinity: log(x)/x**2.",
+    "target_error": "The x**2 weight changes the reciprocal relation and the sign of the unscaled logarithmic moment.",
+    "family_scale": "1"
+  },
+  {
+    "id": "adv_check_quadratic_weight_03",
+    "topic": "quadratic_weight",
+    "question": "Evaluate the improper integral of x**2*log(x)/(x**2+(2)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      0.6648973429866745
+    ],
+    "expected_exact": "pi*(log(2)+1)/(4*(2))",
+    "integral": {
+      "variable": "x",
+      "integrand": "x**2*log(x)/(x**2+(2)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times x**2*log(x). At infinity: log(x)/x**2.",
+    "target_error": "The x**2 weight changes the reciprocal relation and the sign of the unscaled logarithmic moment.",
+    "family_scale": "2"
+  },
+  {
+    "id": "adv_check_quadratic_weight_04",
+    "topic": "quadratic_weight",
+    "question": "Evaluate the improper integral of x**2*log(x)/(x**2+(4)**2)**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      0.46854780213731234
+    ],
+    "expected_exact": "pi*(log(4)+1)/(4*(4))",
+    "integral": {
+      "variable": "x",
+      "integrand": "x**2*log(x)/(x**2+(4)**2)**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times x**2*log(x). At infinity: log(x)/x**2.",
+    "target_error": "The x**2 weight changes the reciprocal relation and the sign of the unscaled logarithmic moment.",
+    "family_scale": "4"
+  },
+  {
+    "id": "adv_check_shifted_denominator_01",
+    "topic": "shifted_denominator",
+    "question": "Evaluate the improper integral of log(x)/(x+(1/2))**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      -1.3862943611198906
+    ],
+    "expected_exact": "log(1/2)/(1/2)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)/(x+(1/2))**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x). At infinity: log(x)/x**2.",
+    "target_error": "The result is zero only at a=1; log(a*t)=log(a)+log(t).",
+    "family_scale": "1/2"
+  },
+  {
+    "id": "adv_check_shifted_denominator_02",
+    "topic": "shifted_denominator",
+    "question": "Evaluate the improper integral of log(x)/(x+(1))**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      0.0
+    ],
+    "expected_exact": "log(1)/(1)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)/(x+(1))**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x). At infinity: log(x)/x**2.",
+    "target_error": "The result is zero only at a=1; log(a*t)=log(a)+log(t).",
+    "family_scale": "1"
+  },
+  {
+    "id": "adv_check_shifted_denominator_03",
+    "topic": "shifted_denominator",
+    "question": "Evaluate the improper integral of log(x)/(x+(2))**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      0.34657359027997264
+    ],
+    "expected_exact": "log(2)/(2)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)/(x+(2))**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x). At infinity: log(x)/x**2.",
+    "target_error": "The result is zero only at a=1; log(a*t)=log(a)+log(t).",
+    "family_scale": "2"
+  },
+  {
+    "id": "adv_check_shifted_denominator_04",
+    "topic": "shifted_denominator",
+    "question": "Evaluate the improper integral of log(x)/(x+(4))**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      0.34657359027997264
+    ],
+    "expected_exact": "log(4)/(4)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)/(x+(4))**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x). At infinity: log(x)/x**2.",
+    "target_error": "The result is zero only at a=1; log(a*t)=log(a)+log(t).",
+    "family_scale": "4"
+  },
+  {
+    "id": "adv_check_squared_log_01",
+    "topic": "squared_log",
+    "question": "Evaluate the improper integral of log(x)**2/(x+(1/2))**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      7.540642295229309
+    ],
+    "expected_exact": "(log(1/2)**2+pi**2/3)/(1/2)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)**2/(x+(1/2))**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x)**2. At infinity: log(x)**2/x**2.",
+    "target_error": "Squaring the logarithm prevents odd cancellation; the integral is strictly positive.",
+    "family_scale": "1/2"
+  },
+  {
+    "id": "adv_check_squared_log_02",
+    "topic": "squared_log",
+    "question": "Evaluate the improper integral of log(x)**2/(x+(1))**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      3.289868133696453
+    ],
+    "expected_exact": "(log(1)**2+pi**2/3)/(1)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)**2/(x+(1))**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x)**2. At infinity: log(x)**2/x**2.",
+    "target_error": "Squaring the logarithm prevents odd cancellation; the integral is strictly positive.",
+    "family_scale": "1"
+  },
+  {
+    "id": "adv_check_squared_log_03",
+    "topic": "squared_log",
+    "question": "Evaluate the improper integral of log(x)**2/(x+(2))**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      1.8851605738073272
+    ],
+    "expected_exact": "(log(2)**2+pi**2/3)/(2)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)**2/(x+(2))**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x)**2. At infinity: log(x)**2/x**2.",
+    "target_error": "Squaring the logarithm prevents odd cancellation; the integral is strictly positive.",
+    "family_scale": "2"
+  },
+  {
+    "id": "adv_check_squared_log_04",
+    "topic": "squared_log",
+    "question": "Evaluate the improper integral of log(x)**2/(x+(4))**2 with respect to x from 0 to infinity. Here log is the natural logarithm. Justify convergence at 0 and infinity separately. If you use a substitution, show the transformed integrand, differential and bounds. Give a decimal answer accurate to at least 8 decimal places.",
+    "expected": [
+      1.3029200473423146
+    ],
+    "expected_exact": "(log(4)**2+pi**2/3)/(4)",
+    "integral": {
+      "variable": "x",
+      "integrand": "log(x)**2/(x+(4))**2",
+      "lower": "0",
+      "upper": "oo"
+    },
+    "convergence": "absolutely convergent",
+    "reference_method": "Scale x=a*t, then use the analytic beta-integral moment identities documented in the generator.",
+    "endpoint_behavior": "Near zero: constant times log(x)**2. At infinity: log(x)**2/x**2.",
+    "target_error": "Squaring the logarithm prevents odd cancellation; the integral is strictly positive.",
+    "family_scale": "4"
+  }
+]

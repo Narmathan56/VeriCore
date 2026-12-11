@@ -4,7 +4,7 @@ def classify(q: str ) -> str:
      # 1. CALCULUS (highest complexity priority)
        if any(k in q for k in [
         "derivative", "differentiate", "integrate",
-        "integration", "limit", "d/dx", "dy/dx"
+        "integration", "integral", "limit", "d/dx", "dy/dx"
     ]):
         return "calculus"
 
